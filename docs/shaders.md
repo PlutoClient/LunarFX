@@ -1,0 +1,2 @@
+# Shader resources
+Experimental GLSL 330 core shader templates are packaged in lunarfx/shaders. A compatible host must compile and link fullscreen.vert with each fragment shader, bind a fullscreen quad and supply textures and uniforms. For bloom, extract highlights, blur horizontally and vertically using separate targets, then composite with the original scene. Never sample a texture attached to the active draw framebuffer. Use linear color space and clamp-to-edge sampling. These templates have not been GPU-tested; no OpenGL or Fabric adapter is included yet.
